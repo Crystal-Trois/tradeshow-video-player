@@ -47,7 +47,7 @@ Une réalisation de [Crystal Trois](https://crystal-trois.com) - [video-player.c
 
 ## Installation simplifiée
 
-Pour un lecteur neuf, aucune ligne de commande : une **image de carte SD prête à l'emploi** est construite et jointe à chaque [version publiée](https://github.com/jherard-fr/tradeshow-video-player/releases).
+Pour un lecteur neuf, aucune ligne de commande : une **image de carte SD prête à l'emploi** est construite et jointe à chaque [version publiée](https://github.com/Crystal-Trois/tradeshow-video-player/releases).
 
 1. Télécharger l'image et l'écrire sur la carte avec Raspberry Pi Imager.
 2. Mettre la carte dans le Pi, brancher la TV et l'alimentation.
@@ -256,7 +256,7 @@ Aucune ligne de commande, aucune clé SSH, aucun réseau nécessaire.
 
 > **État :** l'image est reconstruite et testée automatiquement à chaque version. Un premier démarrage sur un Pi a été essayé avec la 0.4.0, dont les défauts constatés ont été corrigés ; celui des versions récentes reste à confirmer. Vos retours sont bienvenus.
 
-1. Télécharger `tradeshow-video-player-X.Y.Z.img.xz` sur la [page des versions](https://github.com/jherard-fr/tradeshow-video-player/releases) (environ 1 Go). Un fichier `.sha256` permet de vérifier le téléchargement.
+1. Télécharger `tradeshow-video-player-X.Y.Z.img.xz` sur la [page des versions](https://github.com/Crystal-Trois/tradeshow-video-player/releases) (environ 1 Go). Un fichier `.sha256` permet de vérifier le téléchargement.
 2. Ouvrir [Raspberry Pi Imager](https://www.raspberrypi.com/software/), choisir le modèle de Pi, puis **Utiliser une image personnalisée**, sélectionner le fichier et la carte. Si Imager propose la **personnalisation du système, répondre non**.
 3. Mettre la carte dans le Pi, brancher la TV et l'alimentation. Le premier démarrage prend quelques minutes et le Pi peut redémarrer seul.
 4. La TV affiche le logo, le **nom du Wi-Fi du lecteur, son mot de passe et un QR code**. Le scanner avec le téléphone pour rejoindre le réseau ; quelques secondes plus tard, la TV affiche un second code qui ouvre l'administration (ou aller à **http://10.42.0.1**).
@@ -272,7 +272,7 @@ L'accès SSH est désactivé dans cette image.
 Préparée depuis un ordinateur avec Python 3 et Git (commandes utilisées sous Windows).
 
 1. Récupérer le code :
-   `git clone https://github.com/jherard-fr/tradeshow-video-player.git`
+   `git clone https://github.com/Crystal-Trois/tradeshow-video-player.git`
    puis `cd tradeshow-video-player`.
 2. Créer au besoin une clé SSH de maintenance : `ssh-keygen -t ed25519 -f $HOME/.ssh/c3vp_pi`
 3. Générer les fichiers : `python tools/prepare_sd.py files carte --pubkey $HOME/.ssh/c3vp_pi.pub --ref v0.10.2`
@@ -292,7 +292,7 @@ Le mot de passe du Wi-Fi est noté dans `acces-carte.local.txt` dans le dossier 
 
 ```bash
 sudo apt update && sudo apt install -y git dnsmasq-base
-git clone https://github.com/jherard-fr/tradeshow-video-player.git
+git clone https://github.com/Crystal-Trois/tradeshow-video-player.git
 cd tradeshow-video-player
 sudo bash system/install.sh --ssid "Crystal-Trois-Player" --password "un-mot-de-passe"
 sudo reboot

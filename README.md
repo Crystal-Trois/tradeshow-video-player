@@ -49,7 +49,7 @@ Designed and built by [Crystal Trois](https://crystal-trois.com) - [video-player
 
 ## Simplified installation
 
-No command line is needed for a new player: a **ready-to-use SD card image** is built and attached to every [release](https://github.com/jherard-fr/tradeshow-video-player/releases).
+No command line is needed for a new player: a **ready-to-use SD card image** is built and attached to every [release](https://github.com/Crystal-Trois/tradeshow-video-player/releases).
 
 1. Download the image and write it to the card with Raspberry Pi Imager.
 2. Put the card in the Pi, plug in the TV and the power.
@@ -258,7 +258,7 @@ No command line, no SSH key, no network needed.
 
 > **Status:** the image is rebuilt and tested automatically for every release. A first boot on a Pi was tried with 0.4.0, and the defects found were fixed; the first boot of recent versions still needs confirming. Please report how it goes.
 
-1. Download `tradeshow-video-player-X.Y.Z.img.xz` from the [releases page](https://github.com/jherard-fr/tradeshow-video-player/releases) (about 1 GB). A `.sha256` file lets you check the download.
+1. Download `tradeshow-video-player-X.Y.Z.img.xz` from the [releases page](https://github.com/Crystal-Trois/tradeshow-video-player/releases) (about 1 GB). A `.sha256` file lets you check the download.
 2. Open [Raspberry Pi Imager](https://www.raspberrypi.com/software/), choose your Pi, then **Use custom** and select the downloaded file, choose the card. If Imager offers **OS customisation, answer No**.
 3. Put the card in the Pi, plug in the TV and the power. The first start takes a few minutes and the Pi may restart by itself.
 4. The TV shows the logo, the **name of the player's Wi-Fi, its password and a QR code**. Scan it with your phone to join the network; a few seconds later the TV shows a second code that opens the administration (or browse to **http://10.42.0.1**).
@@ -274,7 +274,7 @@ SSH is disabled in this image.
 Prepared from a computer with Python 3 and Git (the commands below were used on Windows).
 
 1. Get the code:
-   `git clone https://github.com/jherard-fr/tradeshow-video-player.git`
+   `git clone https://github.com/Crystal-Trois/tradeshow-video-player.git`
    then `cd tradeshow-video-player`.
 2. Create an SSH key for maintenance if you do not have one: `ssh-keygen -t ed25519 -f $HOME/.ssh/c3vp_pi`
 3. Generate the files: `python tools/prepare_sd.py files card --pubkey $HOME/.ssh/c3vp_pi.pub --ref v0.10.2`
@@ -294,7 +294,7 @@ The Wi-Fi password is written to `acces-carte.local.txt` in the project folder (
 
 ```bash
 sudo apt update && sudo apt install -y git dnsmasq-base
-git clone https://github.com/jherard-fr/tradeshow-video-player.git
+git clone https://github.com/Crystal-Trois/tradeshow-video-player.git
 cd tradeshow-video-player
 sudo bash system/install.sh --ssid "Crystal-Trois-Player" --password "choose-a-password"
 sudo reboot
