@@ -34,7 +34,7 @@ from pathlib import Path
 from . import __version__
 from .config import DATA_DIR
 
-REPO = os.environ.get("C3VP_REPO", "jherard-fr/tradeshow-video-player")
+REPO = os.environ.get("C3VP_REPO", "Crystal-Trois/tradeshow-video-player")
 BASE = Path(os.environ.get("C3VP_BASE", "/opt/c3vp"))
 RELEASES = BASE / "releases"
 CURRENT = BASE / "current"
