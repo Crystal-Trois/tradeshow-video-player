@@ -4,7 +4,7 @@
 
 Un lecteur vidéo autonome pour salons, musées, halls d'accueil, expositions et vitrines : un Raspberry Pi branché en HDMI sur un téléviseur, piloté par une télécommande, réglé depuis un téléphone. Ni cloud, ni compte, ni abonnement, et **rien d'autre à l'écran que vos contenus**.
 
-Une réalisation de [Crystal Trois](https://crystal-trois.com) - [video-player.crystal-trois.com](https://video-player.crystal-trois.com)
+Une réalisation de [Crystal Trois](https://crystal-trois.com) - [video-player.crystal-trois.com](https://video-player.crystal-trois.com) - [Vidéos sur YouTube](https://www.youtube.com/playlist?list=PLRCIj78yTO7U)
 
 ![La boucle sur le téléviseur, et l'interface au téléphone : en direct et clé USB](docs/overview-fr.jpg)
 
